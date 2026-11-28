@@ -1,7 +1,7 @@
 name: Validate and publish development data
 on:
   push:
-    branches: [development, 'dev/illustration-validation']
+    branches: [development, 'dev/illustration-validation', 'dev/illustration-final-20261129']
     paths:
       - 'manifest.json'
       - 'game-config.json'
@@ -51,6 +51,8 @@ jobs:
         run: python3 -m pip install Pillow==12.1.1
       - name: Validate config, progression, and image references
         run: python3 scripts/validate-development.py
+      - name: Validate the 89 experiment illustrations
+        run: python3 scripts/validate-experiments.py
       - name: Promote only the validated snapshot
         if: github.event_name == 'push' && github.ref == 'refs/heads/development'
         env:
