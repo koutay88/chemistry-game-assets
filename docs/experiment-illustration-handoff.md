@@ -6,7 +6,7 @@
 
 素材リポジトリ `koutay88/chemistry-game-assets` の `89` 件の実験イラストを実装候補として整理した。ゲーム本体 `koutay88/chemistry-collection` のコード、公開版、Sites配信には変更を加えていない。
 
-検査前の `verified-development` は `0d771ca5b9808e2b028ffb581f1110a444824677`、その親の素材コミットは `b2317621953ec1d91cd8116eda7dd3dc34634b3e` だった。候補は検証専用ブランチ `dev/illustration-final-20261129` に登録する。検証ブランチの push は既存ワークフローを起動するが、`verified-development` の参照先は切り替えない。開発担当との調整後に別途反映する。
+検査前の `verified-development` は `0d771ca5b9808e2b028ffb581f1110a444824677`、その親の素材コミットは `b2317621953ec1d91cd8116eda7dd3dc34634b3e` だった。候補は検証専用ブランチ `dev/illustration-final-20261129` に登録した。検証ブランチのActionsは成功し、`verified-development` の参照先は切り替えていない。
 
 ## 素材一覧
 
@@ -52,7 +52,7 @@
 
 ## 結果欄
 
-- 期待する登録コミット: この引き継ぎ書と素材・検査コードを含む `dev/illustration-final-20261129` 上のコミット
-- GitHub Actions Run ID: push後に取得して記入
-- Google Drive: 02_実験イラスト内に最終89枚の専用フォルダを作り、対応表・QA CSVとともに登録
-- 開発版へのリリース切替: 未実施
+- 素材登録コミット: `ac4f3122d396433ca8114defbcdc74584fde8d53`（`dev/illustration-final-20261129`）
+- GitHub Actions Run ID: `46180664404`（成功。既存データ検査・89枚検査が完了。昇格ステップはスキップ）
+- Google Drive: [実装用89枚_WebP_20261129](https://drive.google.com/drive/folders/100LzAgxh40huomGjo38fzyPS4rUDoKfx) に89画像を個別登録済み。対応表・QA CSV・引き継ぎ書・89枚ZIPも同フォルダに登録済み。
+- 開発版へのリリース切替: 未実施。最新の `verified-development` は `0d771ca5b9808e2b028ffb581f1110a444824677` のまま。
